@@ -1,0 +1,27 @@
+# 内部会议资料（含真实姓名、绩效与薪酬数据）
+20261125 SLT meeting.docx
+整理结果/
+output/
+
+# 版权存疑的第三方资料与课程音频
+R&D/
+男孩至尊课/
+Junior Achievement/
+
+# 个人学习与生成物
+01_开始学习文件夹/
+02_我的练习/
+generated-images/
+
+# 工具日志与工作记忆（含个人路径和人名）
+.slidep/
+.workbuddy/
+
+# 临时与备份文件
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+Thumbs.db
+.DS_Store

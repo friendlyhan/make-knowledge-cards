@@ -1,0 +1,4 @@
+interface:
+  display_name: "知识卡片制作"
+  short_description: "把粘贴的文章或本地 Markdown/TXT 提炼成 5-8 张知识卡片"
+  default_prompt: "请把下面的文章整理成知识卡片："
